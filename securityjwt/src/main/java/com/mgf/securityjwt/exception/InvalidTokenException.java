@@ -1,0 +1,7 @@
+package com.mgf.securityjwt.exception;
+
+public class InvalidTokenException extends RuntimeException {
+    public InvalidTokenException(String msg) {
+        super(msg);
+    }
+}
